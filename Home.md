@@ -1,0 +1,1 @@
+Jag har gjort ett forum likt twitter, där användare kan lägga upp korta stycken text. Dessa poster är tilldelade tags. Andra användare kommer eventuellt kunna kommentera på dessa poster om jag hinner implementera det.
