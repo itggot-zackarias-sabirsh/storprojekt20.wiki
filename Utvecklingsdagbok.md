@@ -22,3 +22,6 @@ Första fjärrlektionen, mycket produktiv. Har under passset optimerat inloggnin
 
 ### # 26/3
 Har jobbat på logiken bakom tagsen, jag försöker fixa ett bra sätt för användaren att skriva in tags. Har även optimerat postningsprocessen.
+
+### # 26/3
+Jag kommer att skapa en relativ tabell för tags, detta kommer göra det mycket lättare i framtiden. Jag har fixat min CSS idag också, tidigare hade jag ett bugg då filen inte laddades.
