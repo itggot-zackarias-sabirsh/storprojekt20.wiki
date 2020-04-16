@@ -25,3 +25,6 @@ Har jobbat på logiken bakom tagsen, jag försöker fixa ett bra sätt för anv�
 
 ### # 26/3
 Jag kommer att skapa en relativ tabell för tags, detta kommer göra det mycket lättare i framtiden. Jag har fixat min CSS idag också, tidigare hade jag ett bugg då filen inte laddades.
+
+### # 16/4
+Jag har ändrat mycket i databasen och skapat relativa tabeller för posts och tags, detta är för att undvika att ha flera element i en och samma cell i databasen. Postningsprocessen är nu näst intill klar.
