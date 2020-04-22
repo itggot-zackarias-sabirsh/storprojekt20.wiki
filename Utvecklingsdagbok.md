@@ -28,3 +28,6 @@ Jag kommer att skapa en relativ tabell för tags, detta kommer göra det mycket 
 
 ### # 16/4
 Jag har ändrat mycket i databasen och skapat relativa tabeller för posts och tags, detta är för att undvika att ha flera element i en och samma cell i databasen. Postningsprocessen är nu näst intill klar.
+
+### # 22/4
+Jag har jobbat mycket hemma, relativa tabellen fungerar nu och hela postningsprocessen är klar, det som återstår är att se till att jag har fullständing CRUD. Det kommer jag göra genom att tillåta användare redigera och radera sina egna poster, admin ska kunna radera allas poster.
