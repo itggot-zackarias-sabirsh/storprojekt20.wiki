@@ -17,13 +17,10 @@ Sjuk
 ### # 19/3
 Första fjärrlektionen, mycket produktiv. Har under passset optimerat inloggningssytemet ordentligt. Nu kan man inte komma in på huvuddelen av sidan utan att logga in/regristrera sig. Har dessutom startat postningsprocessen som tillåter användare att lägga upp textstycken med taggar. 
 
-### # 19/3
-Första fjärrlektionen, mycket produktiv. Har under passset optimerat inloggningssytemet ordentligt. Nu kan man inte komma in på huvuddelen av sidan utan att logga in/regristrera sig. Har dessutom startat postningsprocessen som tillåter användare att lägga upp textstycken med taggar. 
-
 ### # 26/3
 Har jobbat på logiken bakom tagsen, jag försöker fixa ett bra sätt för användaren att skriva in tags. Har även optimerat postningsprocessen.
 
-### # 26/3
+### # 31/3
 Jag kommer att skapa en relativ tabell för tags, detta kommer göra det mycket lättare i framtiden. Jag har fixat min CSS idag också, tidigare hade jag ett bugg då filen inte laddades.
 
 ### # 16/4
