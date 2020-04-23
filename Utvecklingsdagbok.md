@@ -31,3 +31,6 @@ Jag har ändrat mycket i databasen och skapat relativa tabeller för posts och t
 
 ### # 22/4
 Jag har jobbat mycket hemma, relativa tabellen fungerar nu och hela postningsprocessen är klar, det som återstår är att se till att jag har fullständing CRUD. Det kommer jag göra genom att tillåta användare redigera och radera sina egna poster, admin ska kunna radera allas poster.
+
+### # 23/4
+CRUD funktionalitet är nu helt klar, användare kan radera och redigera sin egna poster, admin kan radera allas poster. Jag funderar på att implementera en sök funktion där man kan klicka på en tagg och se alla inlägg som är tilldelade den taggen.
